@@ -9,13 +9,8 @@
 :root{--bg:#07111e;--panel:#11243a;--panel2:#162e48;--gold:#f2c879;--cyan:#7ce0e8;--white:#f6f8fb;--muted:#c0ccda;--line:#ffffff22;--green:#80d6ae;--red:#f08f8f;--violet:#b9a1ed}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--white)}body{overflow:hidden}
 .bg{position:fixed;inset:0;overflow:hidden;z-index:0;background:radial-gradient(ellipse at 15% 20%,#1a4861 0,transparent 36%),radial-gradient(ellipse at 85% 80%,#44315f 0,transparent 34%),linear-gradient(135deg,#07111e,#0b1b2c 55%,#111729)}
-.bg:before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle,#ffffff14 1px,transparent 1.5px);background-size:36px 36px;animation:stars 32s linear infinite}
-.bg .watermark{position:absolute;width:min(34vw,460px);height:min(34vw,460px);object-fit:contain;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.11;filter:drop-shadow(0 0 24px #f2c87966);animation:flipSide 16s ease-in-out infinite;transform-style:preserve-3d;perspective:1200px;pointer-events:none;backface-visibility:visible}
-.bg .glow{position:absolute;width:45vw;height:45vw;border-radius:50%;filter:blur(100px);opacity:.15;animation:float 18s ease-in-out infinite alternate;background:#4ab5ca;left:-10vw;top:25vh}
-.bg .glow.two{background:#c08a42;left:auto;right:-12vw;top:55vh;animation-delay:-6s}
-@keyframes stars{to{transform:translate3d(36px,36px,0)}}
-@keyframes flipSide{0%{transform:translate(-50%,-50%) rotateY(0deg) scale(1)}50%{transform:translate(-50%,-50%) rotateY(180deg) scale(1.04)}100%{transform:translate(-50%,-50%) rotateY(360deg) scale(1)}}
-@keyframes float{to{transform:translate(12vw,-10vh) scale(1.2)}}
+.bg .watermark{position:absolute;width:min(34vw,460px);height:min(34vw,460px);object-fit:contain;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.16;filter:drop-shadow(0 0 24px #f2c87966);animation:logoSpin 12s linear infinite;transform-style:preserve-3d;pointer-events:none;backface-visibility:visible}
+@keyframes logoSpin{from{transform:translate(-50%,-50%) rotateY(0deg)}to{transform:translate(-50%,-50%) rotateY(360deg)}}
 @media(max-width:700px){.bg .watermark{width:58vw;height:58vw}}
 .app{position:relative;z-index:1;height:100dvh;display:flex;flex-direction:column}
 .topbar{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 2.4vw;border-bottom:1px solid #ffffff1a;background:#06111dcc;backdrop-filter:blur(18px);flex-shrink:0;gap:12px}
@@ -189,19 +184,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 
 
 
-<section class="slide" data-title="Minimalist dan Reguler">
-<div class="wrap"><div class="eyebrow">08 · JALUR LAYANAN</div><h2>Jalur Reguler memiliki volume lebih besar</h2><p class="sub">Data tambahan Juli–Desember 2026 dari laporan khusus Minimalist & Reguler. Cakupan bukan setahun penuh.</p>
-<div class="grid two">
- <div class="panel"><div class="smallcaps">Minimalist · order masuk</div><div class="value">1.507</div><div class="note">$130,575.43 earnings</div><div class="smallcaps" style="margin-top:18px">Order complete</div><h3>1.528</h3><div class="note">$128,393.03 earnings complete</div></div>
- <div class="panel"><div class="smallcaps">Reguler · order masuk</div><div class="value">3.894</div><div class="note">$338,554.15 earnings</div><div class="smallcaps" style="margin-top:18px">Order complete</div><h3>3.922</h3><div class="note">$336,872.03 earnings complete</div></div>
-</div>
-<div class="chartbox zoom" data-title="Perbandingan volume Minimalist dan Reguler">
- <div class="charttitle">Perbandingan order masuk · Juli–Desember</div>
- <div class="barrow"><div class="barlabel">Minimalist</div><div class="track"><div class="fill alt" style="width:38.7%"></div></div><div class="barval">1.507</div></div>
- <div class="barrow"><div class="barlabel">Reguler</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="barval">3.894</div></div>
-</div>
-<div class="callout">Jumlah complete sedikit lebih tinggi daripada order masuk pada kedua jalur. Ini dapat terjadi karena pekerjaan yang selesai pada periode tersebut juga berasal dari order yang masuk lebih awal. Jangan membacanya sebagai tingkat konversi order masuk ke complete pada periode yang sama.</div>
-</div></section>
+
 
 
 
@@ -256,22 +239,22 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 
 
 <section class="slide" data-title="Evaluasi khusus Q4">
-<div class="wrap"><div class="eyebrow">13 · EVALUASI KHUSUS Q4</div><h2>Q4 melemah dari Q3, tetapi tumbuh dibanding Q4 2025</h2>
-<p class="sub">Perbandingan memakai rekap order masuk dan earnings order masuk. Grafik batang vertikal dipakai untuk memperjelas dua pembanding utama.</p>
+<div class="wrap"><div class="eyebrow">12 · EVALUASI KHUSUS Q4</div><h2>Q4 melemah dari Q3, tetapi tumbuh dibanding Q4 2025</h2>
+<p class="sub">Perbandingan order masuk dan earnings masuk. Urutan disusun kronologis agar perubahan dari Q4 2025 hingga Q4 2026 mudah dibaca.</p>
 <div class="grid two">
 <div class="chartbox"><div class="charttitle">Order masuk · jumlah order</div>
 <div class="vchart">
-<div class="vitem"><span class="ranktag high">TERTINGGI</span><div class="vval">3.783</div><div class="vbar highest" style="height:100%"></div><div class="vlabel">Q3 2026</div></div>
-<div class="vitem"><span class="ranktag mid">DI TENGAH</span><div class="vval">3.169</div><div class="vbar" style="height:83.8%"></div><div class="vlabel">Q4 2026</div></div>
-<div class="vitem"><span class="ranktag low">TERENDAH</span><div class="vval">2.837</div><div class="vbar lowest" style="height:75%"></div><div class="vlabel">Q4 2025</div></div>
-</div><p class="note">Q4 turun 16,2% dari Q3, tetapi naik 11,7% dibanding Q4 tahun sebelumnya.</p></div>
+<div class="vitem"><span class="ranktag low">TAHUN SEBELUMNYA</span><div class="vval">2.837</div><div class="vbar lowest" style="height:74.9%"></div><div class="vlabel">Q4 2025</div></div>
+<div class="vitem"><span class="ranktag high">PEMBANDING</span><div class="vval">3.785</div><div class="vbar highest" style="height:100%"></div><div class="vlabel">Q3 2026</div></div>
+<div class="vitem"><span class="ranktag mid">PERIODE TERBARU</span><div class="vval">3.169</div><div class="vbar" style="height:83.7%"></div><div class="vlabel">Q4 2026</div></div>
+</div><p class="note">Q4 2026 turun 16,3% dari Q3 2026, tetapi naik 11,7% dibanding Q4 2025.</p></div>
 <div class="chartbox"><div class="charttitle">Earnings masuk · USD</div>
 <div class="vchart">
-<div class="vitem"><span class="ranktag high">TERTINGGI</span><div class="vval">$310,209</div><div class="vbar highest" style="height:100%"></div><div class="vlabel">Q3 2026</div></div>
-<div class="vitem"><span class="ranktag mid">DI TENGAH</span><div class="vval">$278,197</div><div class="vbar" style="height:89.7%"></div><div class="vlabel">Q4 2026</div></div>
-<div class="vitem"><span class="ranktag low">TERENDAH</span><div class="vval">$227,586</div><div class="vbar lowest" style="height:73.4%"></div><div class="vlabel">Q4 2025</div></div>
-</div><p class="note">Earnings Q4 turun 10,3% dari Q3, tetapi naik 22,2% dibanding Q4 tahun sebelumnya.</p></div></div>
-<div class="callout">Pembacaan utama: Q4 bukan periode terburuk jika dibandingkan tahun sebelumnya. Namun, penurunan terhadap Q3 menunjukkan momentum akhir 2026 melambat. Kenaikan tahunan belum menghapus kebutuhan evaluasi kapasitas, aliran order, dan distribusi pekerjaan.</div>
+<div class="vitem"><span class="ranktag low">TAHUN SEBELUMNYA</span><div class="vval">$227,586</div><div class="vbar lowest" style="height:73.4%"></div><div class="vlabel">Q4 2025</div></div>
+<div class="vitem"><span class="ranktag high">PEMBANDING</span><div class="vval">$310,217</div><div class="vbar highest" style="height:100%"></div><div class="vlabel">Q3 2026</div></div>
+<div class="vitem"><span class="ranktag mid">PERIODE TERBARU</span><div class="vval">$278,197</div><div class="vbar" style="height:89.7%"></div><div class="vlabel">Q4 2026</div></div>
+</div><p class="note">Earnings Q4 2026 turun 10,3% dari Q3 2026, tetapi naik 22,2% dibanding Q4 2025.</p></div></div>
+<div class="callout">Pembacaan utama: Q4 2026 masih lebih tinggi daripada Q4 2025 pada jumlah order maupun earnings. Namun, penurunan dari Q3 menunjukkan laju aktivitas melemah pada akhir tahun.</div>
 </div></section>
 
 <section class="slide" data-title="Akumulasi performa divisi">

@@ -63,6 +63,61 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
   .grid.two.proof-panels{grid-template-columns:minmax(0,1fr)}
   .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Fix khusus grafik proyeksi: semua batang, nilai, dan label dikunci di dalam area grafik */
+.projection-bars{
+  position:relative!important;
+  display:flex!important;
+  align-items:stretch!important;
+  justify-content:center!important;
+  height:230px!important;
+  min-height:230px!important;
+  box-sizing:border-box!important;
+  padding:12px 12px 24px!important;
+  margin:18px 0 12px!important;
+  overflow:hidden!important;
+}
+.projection-bars .proof-item{
+  position:relative!important;
+  display:block!important;
+  height:100%!important;
+  min-height:0!important;
+  flex:0 1 76px!important;
+  align-self:stretch!important;
+}
+.projection-bars .proof-bar{
+  position:absolute!important;
+  left:50%!important;
+  bottom:22px!important;
+  transform:translateX(-50%)!important;
+  height:var(--bar-height)!important;
+  max-height:calc(100% - 22px)!important;
+  width:clamp(30px,3vw,44px)!important;
+  margin:0!important;
+}
+.projection-bars .proof-value{
+  position:absolute!important;
+  left:50%!important;
+  bottom:calc(22px + var(--bar-height) + 5px)!important;
+  top:auto!important;
+  transform:translateX(-50%)!important;
+  white-space:nowrap!important;
+  font-size:clamp(10px,1vw,14px)!important;
+  line-height:1.1!important;
+}
+.projection-bars .proof-label{
+  position:absolute!important;
+  left:50%!important;
+  bottom:0!important;
+  transform:translateX(-50%)!important;
+  font-size:clamp(10px,.95vw,13px)!important;
+  line-height:1.1!important;
+  white-space:nowrap!important;
+}
+@media(max-width:900px){
+  .projection-bars{height:210px!important;min-height:210px!important;gap:clamp(14px,3vw,28px)!important}
+  .projection-bars .proof-bar{width:30px!important}
+}
 </style>
 </head>
 <body>

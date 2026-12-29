@@ -48,6 +48,8 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.grid.three,.casegrid{grid-template-columns:1fr}.chartgrid{grid-template-columns:1fr}.menugrid{grid-template-columns:repeat(2,1fr)}.footer{display:none}.topbar{height:auto;min-height:58px;padding:8px 12px}.brand small{display:none}.btn{padding:8px 10px;font-size:12px}.slide{padding:22px 16px 28px}.bottomnav{padding:0 12px}.detailgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.yearcompare{grid-template-columns:1fr 1fr;gap:7px}.yearpanel{padding:8px}.yearpanel .barrow{grid-template-columns:30px 1fr 58px;gap:5px}.yearpanel .barlabel,.yearpanel .barval{font-size:10px}.grid{grid-template-columns:1fr 1fr;gap:9px}.grid.two{grid-template-columns:1fr}.menugrid{grid-template-columns:1fr}.brand{font-size:11px}.brand-logo{width:34px;height:34px;flex-basis:34px}.actions .optional{display:none}.barrow{grid-template-columns:82px 1fr 65px;gap:7px}.barlabel,.barval{font-size:11px}.detailgrid{grid-template-columns:1fr}.sub{font-size:15px}.value{font-size:26px}}
 @media print{html,body{height:auto;overflow:visible;background:#07111e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.app{height:auto;display:block}.topbar,.bottomnav,.progress,.menu,.dialog,.footer{display:none!important}.main{display:block}.slide{display:block!important;position:relative;inset:auto;min-height:100vh;page-break-after:always;overflow:visible;padding:28px 38px}.bg{position:fixed}.wrap{max-width:none}.chartbox,.card,.panel{break-inside:avoid}.tbl{font-size:10pt}}
+
+.vchart{display:flex;align-items:flex-end;gap:clamp(10px,2vw,24px);height:245px;padding:18px 12px 34px;border-bottom:1px solid #ffffff35;margin:12px 0 4px}.vitem{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px}.vbar{width:min(58px,72%);min-height:5px;border-radius:10px 10px 3px 3px;background:linear-gradient(180deg,var(--gold),#b78c48);position:relative;box-shadow:0 6px 20px #0003}.vbar.alt{background:linear-gradient(180deg,var(--cyan),#367f9b)}.vbar.good{background:linear-gradient(180deg,#9fe3bb,#3b9878)}.vval{font-size:clamp(10px,.9vw,14px);font-weight:850;color:var(--white);text-align:center;line-height:1.2}.vlabel{font-size:12px;color:var(--muted);font-weight:800}.vlegend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.division-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.division-item{padding:17px 19px;border:1px solid #ffffff20;border-radius:15px;background:#ffffff08}.division-item h3{color:var(--gold);margin-bottom:7px;font-size:19px}.division-item p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}@media(max-width:700px){.division-list{grid-template-columns:1fr}.vchart{height:205px;gap:7px;padding-left:4px;padding-right:4px}.vval{font-size:10px}}
 </style>
 </head>
 <body>
@@ -249,6 +251,56 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 <p class="note">Earnings adalah nilai akumulasi yang tercatat pada sumber, bukan laba bersih. Angka order complete Q4 2025 memakai penjumlahan rincian bulanan karena sel TOTAL/QUARTAL tidak konsisten.</p>
 </div></section>
 
+
+<section class="slide" data-title="Evaluasi khusus Q4">
+<div class="wrap"><div class="eyebrow">13 · EVALUASI KHUSUS Q4</div><h2>Q4 melemah dari Q3, tetapi tumbuh dibanding Q4 2025</h2>
+<p class="sub">Perbandingan memakai rekap order masuk dan earnings order masuk. Grafik batang vertikal dipakai untuk memperjelas dua pembanding utama.</p>
+<div class="grid two">
+<div class="chartbox"><div class="charttitle">Order masuk · jumlah order</div>
+<div class="vchart">
+<div class="vitem"><div class="vval">3.783</div><div class="vbar alt" style="height:100%"></div><div class="vlabel">Q3 2026</div></div>
+<div class="vitem"><div class="vval">3.169</div><div class="vbar" style="height:83.8%"></div><div class="vlabel">Q4 2026</div></div>
+<div class="vitem"><div class="vval">2.837</div><div class="vbar good" style="height:75%"></div><div class="vlabel">Q4 2025</div></div>
+</div><p class="note">Q4 turun 16,2% dari Q3, tetapi naik 11,7% dibanding Q4 tahun sebelumnya.</p></div>
+<div class="chartbox"><div class="charttitle">Earnings masuk · USD</div>
+<div class="vchart">
+<div class="vitem"><div class="vval">$310,209</div><div class="vbar alt" style="height:100%"></div><div class="vlabel">Q3 2026</div></div>
+<div class="vitem"><div class="vval">$278,197</div><div class="vbar" style="height:89.7%"></div><div class="vlabel">Q4 2026</div></div>
+<div class="vitem"><div class="vval">$227,586</div><div class="vbar good" style="height:73.4%"></div><div class="vlabel">Q4 2025</div></div>
+</div><p class="note">Earnings Q4 turun 10,3% dari Q3, tetapi naik 22,2% dibanding Q4 tahun sebelumnya.</p></div></div>
+<div class="callout">Pembacaan utama: Q4 bukan periode terburuk jika dibandingkan tahun sebelumnya. Namun, penurunan terhadap Q3 menunjukkan momentum akhir 2026 melambat. Kenaikan tahunan belum menghapus kebutuhan evaluasi kapasitas, aliran order, dan distribusi pekerjaan.</div>
+</div></section>
+
+<section class="slide" data-title="Akumulasi performa divisi">
+<div class="wrap"><div class="eyebrow">14 · AKUMULASI PERFORMA DIVISI</div><h2>Kontribusi tiap divisi dalam alur produksi</h2>
+<p class="sub">Ringkasan tertulis berdasarkan pembagian tugas dan alur kerja operasional studio. Bagian ini bukan pemeringkatan individu.</p>
+<div class="division-list">
+<div class="division-item"><h3>Sketcher</h3><p>Menangani pekerjaan dari brief yang membutuhkan proses sketsa/ilustrasi, proofing ke klien, serta revisi sketch. Kontribusinya berada pada tahap pembentukan visual awal dan penyelesaian arahan gambar.</p></div>
+<div class="division-item"><h3>Colorist</h3><p>Menangani proses lineart, coloring, finishing, approval ke klien, dan revisi hasil. Divisi ini berperan pada tahap finalisasi visual hingga pekerjaan siap dikirim atau diselesaikan.</p></div>
+<div class="division-item"><h3>Minimalist</h3><p>Menangani brief minimalist, revisi, serta desain turunan seperti business card, social media kit, dan brand guide. Perannya melayani kebutuhan desain yang lebih ringkas dan pengembangan aset turunan.</p></div>
+<div class="division-item"><h3>Marketing</h3><p>Menangani komunikasi dan penerimaan order, input detail awal klien, serta koordinasi kebutuhan brief. Kelengkapan informasi di tahap awal memengaruhi kelancaran proses produksi.</p></div>
+<div class="division-item"><h3>Project Manager / Produksi</h3><p>Membantu penentuan alur pengerjaan, plotting tim, prioritas order, dan koordinasi antarbagian saat ada kendala brief atau penumpukan pekerjaan.</p></div>
+<div class="division-item"><h3>Operasional</h3><p>Menjaga pencatatan database, breakdown brief, sirkulasi order, invoice, pemantauan workflow, dan evaluasi data. Perannya memastikan aliran informasi dan status pekerjaan tercatat serta dapat dipantau.</p></div>
+</div>
+<div class="callout">Catatan data: sumber laporan yang tersedia belum memuat rekap kuantitatif performa per divisi yang lengkap dan seragam. Karena itu, bagian ini disajikan sebagai akumulasi kontribusi berdasarkan fungsi kerja, bukan angka output atau penilaian produktivitas yang tidak tersedia.</div>
+</div></section>
+
+<section class="slide" data-title="Proyeksi 2027">
+<div class="wrap"><div class="eyebrow">15 · PROYEKSI 2027</div><h2>Ilustrasi jika laju pertumbuhan 2026 berulang</h2>
+<p class="sub">Proyeksi mekanis menggunakan pertumbuhan tahunan 2025–2026 sebagai asumsi yang sama untuk 2027. Ini bukan target resmi atau jaminan hasil.</p>
+<div class="grid two">
+<div class="chartbox"><div class="charttitle">Order masuk · aktual dan ilustrasi</div><div class="vchart">
+<div class="vitem"><div class="vval">10.468</div><div class="vbar alt" style="height:55.3%"></div><div class="vlabel">2025</div></div>
+<div class="vitem"><div class="vval">14.077</div><div class="vbar" style="height:74.3%"></div><div class="vlabel">2026</div></div>
+<div class="vitem"><div class="vval">18.934</div><div class="vbar good" style="height:100%"></div><div class="vlabel">2027*</div></div>
+</div><p class="note">Asumsi pertumbuhan +34,5% per tahun. Proyeksi sekitar 18.934 order masuk.</p></div>
+<div class="chartbox"><div class="charttitle">Earnings masuk · aktual dan ilustrasi</div><div class="vchart">
+<div class="vitem"><div class="vval">$809k</div><div class="vbar alt" style="height:49%"></div><div class="vlabel">2025</div></div>
+<div class="vitem"><div class="vval">$1.156k</div><div class="vbar" style="height:70%"></div><div class="vlabel">2026</div></div>
+<div class="vitem"><div class="vval">$1.652k</div><div class="vbar good" style="height:100%"></div><div class="vlabel">2027*</div></div>
+</div><p class="note">Asumsi pertumbuhan +42,9% per tahun. Proyeksi sekitar US$1.652.290 earnings.</p></div></div>
+<div class="callout">*Proyeksi dihitung dengan mengulang persentase pertumbuhan 2025–2026 pada basis 2026. Angka ini sebaiknya dipakai sebagai skenario pembanding saat rapat, lalu disesuaikan dengan kapasitas tim, pipeline klien, dan keputusan target 2027. Earnings adalah nilai tercatat, bukan laba bersih.</div>
+</div></section>
 <section class="slide" data-title="Kesimpulan tahunan">
 <div class="wrap"><div class="eyebrow">12 · PENCAPAIAN 2026</div><h2>Satu tahun bertumbuh, satu tim yang bergerak bersama</h2><p class="sub">Capaian ini merupakan hasil kontribusi seluruh akun dan divisi—dari menerima brief, produksi, quality control, komunikasi klien, hingga operasional pendukung.</p>
 <div class="grid two">

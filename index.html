@@ -174,7 +174,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 @media(max-width:520px){.freesketch-slide .vchart{gap:4px!important;padding-left:4px!important;padding-right:4px!important}.freesketch-slide .vlabel{font-size:8px!important}}
 
 /* Scroll fix: halaman 10–14 memakai main sebagai satu-satunya scroll container */
-.main{height:auto!important;flex:1 1 auto!important;min-height:0!important;overflow-y:hidden!important;overflow-x:hidden!important}
+.main{height:auto!important;flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:thin!important;scrollbar-color:#71879d #12243a!important}
 .main>.slide[data-title="Perbandingan Q4 2025 dan Q4 2026"],
 .main>.slide[data-title="Freesketch 2026"],
 .main>.slide[data-title="Akumulasi performa divisi"],
@@ -681,7 +681,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 <script>
 const slides=[...document.querySelectorAll('.slide')];let current=0;
 const counter=document.getElementById('counter'),progress=document.getElementById('progress');
-function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);if(n===current)s.scrollTop=0;});counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';}
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);s.scrollTop=0;});document.querySelector('.main').scrollTop=0;counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';}
 function next(){show(current+1)}function prev(){show(current-1)}
 function toggleMenu(){document.getElementById('menu').classList.toggle('open')}
 function toggleFull(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}}

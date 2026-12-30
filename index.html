@@ -162,12 +162,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 .slide[data-title="Kelompok akun kecil Q4 2026"] .detail-note{font-size:10px!important;margin:5px 0!important}
 @media(max-width:900px){.slide[data-title="Kelompok akun kecil Q4 2026"] .bar-grid,.slide[data-title="Perbandingan Q4 2025 dan Q4 2026"] .bar-grid{grid-template-columns:1fr!important}.slide[data-title="Kelompok akun kecil Q4 2026"] .small-account-tables{grid-template-columns:1fr}}
 @media print{.slide[data-title="Kelompok akun kecil Q4 2026"] .bar-grid,.slide[data-title="Perbandingan Q4 2025 dan Q4 2026"] .bar-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.slide[data-title="Kelompok akun kecil Q4 2026"] .small-account-tables{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* Perbaikan scroll halaman dan grafik Freesketch */
-html,body{overflow:hidden!important}
-.app{height:100dvh!important;min-height:0!important}
-.main{position:relative!important;flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;margin-bottom:58px!important}
-.slide{inset:0!important;height:auto!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;touch-action:pan-y!important;scrollbar-width:thin;scrollbar-color:#71879d #12243a}
-.slide::-webkit-scrollbar{width:9px}.slide::-webkit-scrollbar-track{background:#12243a}.slide::-webkit-scrollbar-thumb{background:#71879d;border-radius:8px}
+/* Scroll dikembalikan ke perilaku asli .slide { overflow:auto }, sama seperti halaman 9. */
 .freesketch-slide .chartgrid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
 .freesketch-slide .chartbox{min-width:0;overflow:hidden}
 .freesketch-slide .vchart{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;align-items:stretch!important;gap:clamp(8px,1.5vw,20px)!important;height:270px!important;min-height:270px!important;padding:14px 12px 30px!important;margin:12px 0 8px!important;box-sizing:border-box;border-bottom:1px solid #ffffff35}
@@ -668,7 +663,7 @@ html,body{overflow:hidden!important}
 <script>
 const slides=[...document.querySelectorAll('.slide')];let current=0;
 const counter=document.getElementById('counter'),progress=document.getElementById('progress');
-function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);if(n===current)s.scrollTop=0;});counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';document.querySelector('.main').scrollTop=0;}
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);if(n===current)s.scrollTop=0;});counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';}
 function next(){show(current+1)}function prev(){show(current-1)}
 function toggleMenu(){document.getElementById('menu').classList.toggle('open')}
 function toggleFull(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}}

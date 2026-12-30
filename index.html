@@ -16,7 +16,7 @@
 .topbar{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 2.4vw;border-bottom:1px solid #ffffff1a;background:#06111dcc;backdrop-filter:blur(18px);flex-shrink:0;gap:12px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.09em;white-space:nowrap}.brand-logo{width:42px;height:42px;object-fit:contain;border-radius:8px;flex:0 0 42px;background:#a90000}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.18em;font-weight:600}
 .actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.btn{border:1px solid #ffffff30;color:white;background:#12283f;padding:9px 13px;border-radius:11px;font-weight:750;cursor:pointer;font-size:13px;transition:.2s}.btn:hover{background:#25445f;border-color:#f2c87988}.btn.primary{background:linear-gradient(120deg,#b78c48,#e5c57f);color:#101a27;border:0}
-.main{flex:1;position:relative;min-height:0}.slide{display:none;position:absolute;inset:0;overflow:auto;padding:3.2vh 5vw 7vh;animation:slideIn .32s ease}.slide.active{display:block}@keyframes slideIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.main{flex:1 1 auto;position:relative;min-height:0;overflow:hidden}.slide{display:none;position:absolute;inset:0;min-height:0;max-height:100%;overflow-x:hidden;overflow-y:auto;padding:3.2vh 5vw 7vh;animation:slideIn .32s ease;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#71879d #12243a}.slide.active{display:block}@keyframes slideIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .wrap{max-width:1480px;margin:auto}.eyebrow{color:var(--cyan);font-size:clamp(11px,1vw,16px);font-weight:850;letter-spacing:.18em;text-transform:uppercase}
 h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margin:16px 0 20px}h2{font-size:clamp(31px,3.7vw,58px);line-height:1.04;letter-spacing:-.04em;margin:10px 0 12px}h3{font-size:clamp(19px,1.8vw,27px);margin:0 0 12px}
 .sub{font-size:clamp(16px,1.5vw,23px);line-height:1.42;color:var(--muted);max-width:1120px;margin:0 0 24px}
@@ -174,8 +174,6 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 @media(max-width:520px){.freesketch-slide .vchart{gap:4px!important;padding-left:4px!important;padding-right:4px!important}.freesketch-slide .vlabel{font-size:8px!important}}
 
 /* Semua halaman memakai mekanisme scroll slide yang sama, termasuk halaman 9. */
-.slide{display:none;position:absolute;inset:0;overflow-y:auto!important;overflow-x:hidden!important;padding:3.2vh 5vw 7vh;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#71879d #12243a}
-.slide.active{display:block}
 </style>
 <style data-jss="" data-meta="MuiDialog">
 @media print {

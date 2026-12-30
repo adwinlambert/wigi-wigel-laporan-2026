@@ -145,6 +145,27 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 .q4line-key{display:inline-block;width:16px;height:3px;border-radius:4px;vertical-align:middle;margin-right:5px}
 @media(max-width:900px){.q4line-grid{grid-template-columns:1fr}.q4line-panel{padding:16px}.q4line-svg{height:58px}}
 </style>
+<style id="q4-line-chart-reference-style">
+.q4line-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.q4line-panel{background:#0e2035e8;border:1px solid #ffffff1c;border-radius:19px;padding:clamp(16px,1.8vw,25px);min-width:0}
+.q4line-title{font-size:clamp(18px,1.5vw,24px);font-weight:850;margin:0 0 14px;color:var(--gold)}
+.q4line-legend{display:flex;gap:13px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:0 0 8px}
+.q4line-key{display:inline-block;width:17px;height:4px;border-radius:4px;vertical-align:middle;margin-right:5px}
+.q4line-metric{padding:10px 0 12px;border-top:1px solid #ffffff16}
+.q4line-metric h3{font-size:clamp(12px,1vw,15px);margin:0 0 5px}
+.q4line-svg{display:block;width:100%;height:84px;overflow:visible}
+.q4line-svg .guide{stroke:#ffffff20;stroke-width:1;stroke-dasharray:3 5}
+.q4line-svg .line-old{stroke:#b59af0;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.q4line-svg .line-new{stroke:#71dce5;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.q4line-svg .line-down{stroke:#efbd68;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.q4line-svg circle{stroke:#0e2035;stroke-width:3}
+.q4line-axis{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:var(--muted);font-weight:750;margin-top:-3px}
+.q4line-values{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--white);font-weight:850;margin-top:3px}
+.q4line-values span:last-child{text-align:right}
+.q4line-change{font-size:11px;font-weight:850;text-align:right;margin-top:4px;color:var(--cyan)}
+.q4line-change.down{color:#f2c879}
+@media(max-width:900px){.q4line-grid{grid-template-columns:1fr}.q4line-svg{height:76px}}
+</style>
 </head>
 <body>
 <div class="bg"><img alt="Logo simbol Wigi Wigel" class="watermark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEIAAABRCAYAAABmFnDdAAADY0lEQVR42u2bTUhUURzF/1dNMYoWEUZfRCjiIsqCciFBCEKLQIkWhQspWghunAxCyEWLwFoXhCVFaZCrchcOZZBJSBAiQYRREGVTIIiWNnhaNNAw+XHezH333ffePbsZ7/3NeYf7f/fD90ScnJycnJycnEIqAEkAA3EP4Tj+qSpILyrgIJD1cVEpVRaUl6IAQxjL+aoUQG/cSuIYVlZlbEojpyT+N6WUinxpAEgSbZqjXhLNIBSHewOjw1EP4QkRwr2oh9DkSoIviSNRD+ExEcKDqIdQ7UribxBpIodGklUb1hAGiBCSJGtDpn1r2EI4pLMkAEyFsowALBA5HCVZZ3P6vQ5LCP26SmKVqTdhewi7NZfEJ1Mzje7d5weizSkyhISI7Fzl7+O2joa7xGAY07katTGEGs0lMU7gztsYxHfC+BmS1UqwftgYwnXC+JTmDdpG20Io0VwSIwTuio2jYVpjSTSH9QZ5jfA9qbkkSm0LYY/mknhB4HptHA1vCeNdJOskwVry4K3NVAidhPFRzSWxiWS1Z9oftOX8sYxkDRGs/ny8+R3CJGG8m2Q1EqwFD97e5/S971cIbYTxac0jq5JkXVyh/95ASkLzwmlYg7d53SEkCeOXSVY9wZrz4O3zGqxHukI4Rxif8cBLEby6AksiV1WmZol6ktVj+swio0UdJ1RfiTbsbvAZ0WaXD/f6EZNrh/0kq4NgPdfobVTnzVIBWCR+tILkDQJYWoM1RLKKjc0aWWHoXFUOE6xbJGvLMn1Tfq4st5JhlGiclvtI1vasPr9M7DVqCfNpD7xXBK+TZO3LtDfzVB6AE4T53x547wienU/akWF42XvMErwGW8NoJ8ynPPBmCF61rWEkCPMTHnjMf9I32xrGTcL8S5JVFOrHjQA8JPzfDmJmCiIM5uitm+A8JThXxWaR64ILBS6y7kgYBGCCuJjTy/TrI/oNSpgEYJ64qJas9jeI9m8kjGKfxgdwSefWPB8pEyNDRMoLxHxTSlX46dP3N3iUUutFZK4AxEe/QzAyIjKjolxE8jkkSSul1pnwaOSdLqXUTxHZlkc/IyEYCyJzUV9E5ADZfFZEiiXKAtBAzBA7JA4CULdKCDUSJwFoCc3Bi4EwOmLzThcRRg+AJnFycnJycnJyCqn+AJVamdr11TvhAAAAAElFTkSuQmCC"/></div>
@@ -230,57 +251,56 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 <div class="callout">Pada 2026, order complete tertinggi terjadi di Q3 (3.674), sedangkan earnings complete tertinggi juga terjadi di Q3 ($297,482.01). Q4 turun pada kedua ukuran tersebut.</div>
 <p class="note">Catatan sumber 2025: sel TOTAL/QUARTAL Q4 mencatat 2.887 order complete dan earnings complete $306.881,61. Penjumlahan tiga rincian bulanan menghasilkan nilai berbeda; angka tabel mengikuti sel TOTAL/QUARTAL pada CSV sumber.</p>
 </div></section>
-<section class="slide" data-title="Order complete per akun"><div class="wrap"><div class="eyebrow">06 · KONTRIBUSI AKUN · ORDER COMPLETE</div><h2>Akun dengan order complete terbanyak</h2><p class="sub">Peringkat berdasarkan jumlah order yang selesai pada 2026. Kolom 2025 menjadi pembanding untuk akun yang sama.</p><div class="tablewrap zoom" data-title="Peringkat akun berdasarkan order complete"><table class="tbl"><thead><tr><th>#</th><th>Akun</th><th class="num">Order complete 2025</th><th class="num">Order complete 2026</th><th class="num">Perubahan</th></tr></thead><tbody><tr><td>1</td><td>SEVEN HEAVEN</td><td class="num">2.923</td><td class="num">3.599</td><td class="num">+23,1%</td></tr><tr><td>2</td><td>STR DIGO</td><td class="num">558</td><td class="num">2.916</td><td class="num">+422,6%</td></tr><tr><td>3</td><td>LORREL</td><td class="num">1.228</td><td class="num">2.056</td><td class="num">+67,4%</td></tr><tr><td>4</td><td>WIGI WIGEL</td><td class="num">3.125</td><td class="num">1.860</td><td class="num">-40,5%</td></tr><tr><td>5</td><td>WOODEN GRAFIS</td><td class="num">279</td><td class="num">1.162</td><td class="num">+316,5%</td></tr><tr><td>6</td><td>EDWIN JO</td><td class="num">0</td><td class="num">846</td><td class="num">Baru</td></tr><tr><td>7</td><td>RIDHO.SD</td><td class="num">0</td><td class="num">514</td><td class="num">Baru</td></tr><tr><td>8</td><td>ROODLE</td><td class="num">504</td><td class="num">205</td><td class="num">-59,3%</td></tr><tr><td>9</td><td>KARAKANAKA</td><td class="num">376</td><td class="num">126</td><td class="num">-66,5%</td></tr><tr><td>10</td><td>PIXEL_POINT</td><td class="num">115</td><td class="num">100</td><td class="num">-13,0%</td></tr></tbody></table></div><div class="callout">Angka 2026 mengikuti tabel ORDER COMPLETE 2026 pada CSV terbaru. Peringkat berdasarkan jumlah order complete, bukan order masuk. Perubahan dibandingkan dengan angka 2025 yang sudah tercantum pada materi sebelumnya.</div></div></section>
-<section class="slide" data-title="Earnings complete per akun"><div class="wrap"><div class="eyebrow">07 · KONTRIBUSI AKUN · EARNINGS COMPLETE</div><h2>Akun dengan earnings complete terbesar</h2><p class="sub">Peringkat berdasarkan nilai earnings dari pekerjaan yang selesai pada 2026, dibandingkan <section class="slide" data-title="Perbandingan Q4 2024–2026">
+<section class="slide" data-title="Order complete per akun"><div class="wrap"><div class="eyebrow">06 · KONTRIBUSI AKUN · ORDER COMPLETE</div><h2>Akun dengan order complete terbanyak</h2><p class="sub">Peringkat berdasarkan jumlah order yang selesai pada 2026. Kolom 2025 menjadi pembanding untuk akun yang sama.</p><div class="tablewrap zoom" data-title="Peringkat akun berdasarkan order complete"><table class="tbl"><thead><tr><th>#</th><th>Akun</th><th class="num">Order complete 2025</th><th class="num">Order complete 2026</th><t<section class="slide" data-title="Perbandingan Q4 2024–2026">
 <div class="wrap">
 <div class="eyebrow">08 · PERBANDINGAN KINERJA Q4</div>
 <h2>Perbandingan kinerja antar-kuartal</h2>
-<p class="sub">Diagram garis memperlihatkan arah perubahan empat indikator pada dua perbandingan kuartal.</p>
+<p class="sub">Diagram garis memperlihatkan perubahan empat indikator pada dua perbandingan kuartal.</p>
 <div class="q4line-grid">
 <div class="q4line-panel"><div class="q4line-title">Q4 2024 vs Q4 2025</div>
 <div class="q4line-legend"><span><i class="q4line-key" style="background:#b59af0"></i>Q4 2024</span><span><i class="q4line-key" style="background:#71dce5"></i>Q4 2025</span></div>
 <div class="q4line-metric">
 <h3>Order masuk</h3>
-<div class="q4line-values"><span>Q4 2024 · 1.700</span><span>Q4 2025 · 2.837</span></div>
-<svg class="q4line-svg" viewBox="0 0 300 64" role="img" aria-label="Order masuk: Q4 2024 dibanding Q4 2025">
-<line class="guide" x1="18" y1="12" x2="282" y2="12"/><line class="guide" x1="18" y1="42" x2="282" y2="42"/>
-<path d="M 18 24.0 L 282 12.0" fill="none" stroke="#71dce5" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="18" cy="24.0" r="5.5" fill="#b59af0"/><circle cx="282" cy="12.0" r="5.5" fill="#71dce5"/>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Order masuk: Q4 2024 1.700, Q4 2025 2.837">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 55 C 90 55, 210 22, 282 22" fill="none" stroke="#71dce5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="55" r="5.5" fill="#b59af0"/><circle cx="282" cy="22" r="5.5" fill="#71dce5"/>
 </svg>
-<div class="q4line-dots"><span>Q4 2024</span><strong>Q4 2025</strong></div>
+<div class="q4line-axis"><span>Q4 2024</span><span>Q4 2025</span></div>
+<div class="q4line-values"><span>1.700</span><span>2.837</span></div>
 <div class="q4line-change">Naik 66,9%</div>
 </div>
 <div class="q4line-metric">
 <h3>Order complete</h3>
-<div class="q4line-values"><span>Q4 2024 · 1.683</span><span>Q4 2025 · 2.887</span></div>
-<svg class="q4line-svg" viewBox="0 0 300 64" role="img" aria-label="Order complete: Q4 2024 dibanding Q4 2025">
-<line class="guide" x1="18" y1="12" x2="282" y2="12"/><line class="guide" x1="18" y1="42" x2="282" y2="42"/>
-<path d="M 18 24.5 L 282 12.0" fill="none" stroke="#71dce5" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="18" cy="24.5" r="5.5" fill="#b59af0"/><circle cx="282" cy="12.0" r="5.5" fill="#71dce5"/>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Order complete: Q4 2024 1.683, Q4 2025 2.887">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 55 C 90 55, 210 22, 282 22" fill="none" stroke="#71dce5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="55" r="5.5" fill="#b59af0"/><circle cx="282" cy="22" r="5.5" fill="#71dce5"/>
 </svg>
-<div class="q4line-dots"><span>Q4 2024</span><strong>Q4 2025</strong></div>
+<div class="q4line-axis"><span>Q4 2024</span><span>Q4 2025</span></div>
+<div class="q4line-values"><span>1.683</span><span>2.887</span></div>
 <div class="q4line-change">Naik 71,5%</div>
 </div>
 <div class="q4line-metric">
 <h3>Earnings masuk</h3>
-<div class="q4line-values"><span>Q4 2024 · $130,237</span><span>Q4 2025 · $227,586</span></div>
-<svg class="q4line-svg" viewBox="0 0 300 64" role="img" aria-label="Earnings masuk: Q4 2024 dibanding Q4 2025">
-<line class="guide" x1="18" y1="12" x2="282" y2="12"/><line class="guide" x1="18" y1="42" x2="282" y2="42"/>
-<path d="M 18 24.8 L 282 12.0" fill="none" stroke="#71dce5" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="18" cy="24.8" r="5.5" fill="#b59af0"/><circle cx="282" cy="12.0" r="5.5" fill="#71dce5"/>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Earnings masuk: Q4 2024 $130.237, Q4 2025 $227.586">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 55 C 90 55, 210 22, 282 22" fill="none" stroke="#71dce5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="55" r="5.5" fill="#b59af0"/><circle cx="282" cy="22" r="5.5" fill="#71dce5"/>
 </svg>
-<div class="q4line-dots"><span>Q4 2024</span><strong>Q4 2025</strong></div>
+<div class="q4line-axis"><span>Q4 2024</span><span>Q4 2025</span></div>
+<div class="q4line-values"><span>$130.237</span><span>$227.586</span></div>
 <div class="q4line-change">Naik 74,7%</div>
 </div>
 <div class="q4line-metric">
 <h3>Earnings complete</h3>
-<div class="q4line-values"><span>Q4 2024 · $129,942</span><span>Q4 2025 · $306,882</span></div>
-<svg class="q4line-svg" viewBox="0 0 300 64" role="img" aria-label="Earnings complete: Q4 2024 dibanding Q4 2025">
-<line class="guide" x1="18" y1="12" x2="282" y2="12"/><line class="guide" x1="18" y1="42" x2="282" y2="42"/>
-<path d="M 18 29.3 L 282 12.0" fill="none" stroke="#71dce5" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="18" cy="29.3" r="5.5" fill="#b59af0"/><circle cx="282" cy="12.0" r="5.5" fill="#71dce5"/>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Earnings complete: Q4 2024 $129.942, Q4 2025 $306.882">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 58 C 90 58, 210 18, 282 18" fill="none" stroke="#71dce5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="58" r="5.5" fill="#b59af0"/><circle cx="282" cy="18" r="5.5" fill="#71dce5"/>
 </svg>
-<div class="q4line-dots"><span>Q4 2024</span><strong>Q4 2025</strong></div>
+<div class="q4line-axis"><span>Q4 2024</span><span>Q4 2025</span></div>
+<div class="q4line-values"><span>$129.942</span><span>$306.882</span></div>
 <div class="q4line-change">Naik 136,2%</div>
 </div>
 </div>
@@ -288,25 +308,51 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 <div class="q4line-legend"><span><i class="q4line-key" style="background:#b59af0"></i>Q3 2026</span><span><i class="q4line-key" style="background:#efbd68"></i>Q4 2026</span></div>
 <div class="q4line-metric">
 <h3>Order masuk</h3>
-<div class="q4line-values"><span>Q3 2026 · 3.783</span><span>Q4 2026 · 3.169</span></div>
-<svg class="q4line-svg" viewBox="0 0 300 64" role="img" aria-label="Order masuk: Q3 2026 dibanding Q4 2026">
-<line class="guide" x1="18" y1="12" x2="282" y2="12"/><line class="guide" x1="18" y1="42" x2="282" y2="42"/>
-<path d="M 18 12.0 L 282 16.9" fill="none" stroke="#efbd68" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="18" cy="12.0" r="5.5" fill="#b59af0"/><circle cx="282" cy="16.9" r="5.5" fill="#efbd68"/>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Order masuk: Q3 2026 3.783, Q4 2026 3.169">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 20 C 90 20, 210 52, 282 52" fill="none" stroke="#efbd68" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="20" r="5.5" fill="#b59af0"/><circle cx="282" cy="52" r="5.5" fill="#efbd68"/>
 </svg>
-<div class="q4line-dots"><span>Q3 2026</span><strong>Q4 2026</strong></div>
+<div class="q4line-axis"><span>Q3 2026</span><span>Q4 2026</span></div>
+<div class="q4line-values"><span>3.783</span><span>3.169</span></div>
 <div class="q4line-change down">Turun 16,23%</div>
 </div>
 <div class="q4line-metric">
 <h3>Order complete</h3>
-<div class="q4line-values"><span>Q3 2026 · 3.674</span><span>Q4 2026 · 3.195</span></div>
-<svg class="q4line-svg" viewBox="0 0 300 64" role="img" aria-label="Order complete: Q3 2026 dibanding Q4 2026">
-<line class="guide" x1="18" y1="12" x2="282" y2="12"/><line class="guide" x1="18" y1="42" x2="282" y2="42"/>
-<path d="M 18 12.0 L 282 15.9" fill="none" stroke="#efbd68" stroke-width="3.5" stroke-linecap="round"/>
-<circle cx="18" cy="12.0" r="5.5" fill="#b59af0"/><circle cx="282" cy="15.9" r="5.5" fill="#efbd68"/>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Order complete: Q3 2026 3.674, Q4 2026 3.195">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 20 C 90 20, 210 52, 282 52" fill="none" stroke="#efbd68" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="20" r="5.5" fill="#b59af0"/><circle cx="282" cy="52" r="5.5" fill="#efbd68"/>
 </svg>
-<div class="q4line-dots"><span>Q3 2026</span><strong>Q4 2026</strong></div>
+<div class="q4line-axis"><span>Q3 2026</span><span>Q4 2026</span></div>
+<div class="q4line-values"><span>3.674</span><span>3.195</span></div>
 <div class="q4line-change down">Turun 13,04%</div>
+</div>
+<div class="q4line-metric">
+<h3>Earnings masuk</h3>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Earnings masuk: Q3 2026 $310.209, Q4 2026 $278.197">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 20 C 90 20, 210 52, 282 52" fill="none" stroke="#efbd68" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="20" r="5.5" fill="#b59af0"/><circle cx="282" cy="52" r="5.5" fill="#efbd68"/>
+</svg>
+<div class="q4line-axis"><span>Q3 2026</span><span>Q4 2026</span></div>
+<div class="q4line-values"><span>$310.209</span><span>$278.197</span></div>
+<div class="q4line-change down">Turun 10,32%</div>
+</div>
+<div class="q4line-metric">
+<h3>Earnings complete</h3>
+<svg class="q4line-svg" viewBox="0 0 300 84" role="img" aria-label="Earnings complete: Q3 2026 $297.482, Q4 2026 $279.926">
+<line class="guide" x1="18" y1="16" x2="282" y2="16"/><line class="guide" x1="18" y1="54" x2="282" y2="54"/>
+<path d="M 18 20 C 90 20, 210 52, 282 52" fill="none" stroke="#efbd68" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="20" r="5.5" fill="#b59af0"/><circle cx="282" cy="52" r="5.5" fill="#efbd68"/>
+</svg>
+<div class="q4line-axis"><span>Q3 2026</span><span>Q4 2026</span></div>
+<div class="q4line-values"><span>$297.482</span><span>$279.926</span></div>
+<div class="q4line-change down">Turun 5,90%</div>
+</div>
+</div></div>
+<div class="callout">Q4 2025 meningkat pada seluruh indikator dibanding Q4 2024. Sementara itu, Q4 2026 mengalami penurunan pada seluruh indikator dibanding Q3 2026. Order masuk Q4 2026 tercatat 3.169, sedangkan order complete 3.195.</div>
+</div></section> class="q4line-change down">Turun 13,04%</div>
 </div>
 <div class="q4line-metric">
 <h3>Earnings masuk</h3>

@@ -55,12 +55,12 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
   transform:translateY(8px)!important;
   max-height:calc(100% - 8px)!important;
 }
-<style>
+
 .forecast-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
 .forecast-chart{padding:14px 16px;min-width:0}.flegend{display:flex;gap:16px;font-size:11px;color:var(--muted);margin:4px 0 10px}.flegend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px}.factual{background:#8b78c9}.fforecast{background:#70d5df}.fmonth{display:grid;grid-template-columns:30px minmax(0,1fr) minmax(0,1fr) 104px;align-items:center;gap:7px;margin:7px 0}.fmonth b{font-size:11px;color:var(--muted)}.fbarline{height:10px;background:#ffffff12;border-radius:8px;overflow:hidden}.fbarline span{display:block;height:100%;border-radius:8px}.fmonth small{font-size:10px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:900px){.forecast-kpis{grid-template-columns:repeat(2,1fr)}.fmonth{grid-template-columns:24px minmax(0,1fr) minmax(0,1fr) 86px;gap:5px}.fmonth small{font-size:9px}}
 @media(max-width:520px){.fmonth{grid-template-columns:22px minmax(0,1fr) minmax(0,1fr);}.fmonth small{grid-column:2/4;text-align:left}}
-<style>
+
 .errbars{height:190px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;padding:12px 3px 25px;border-bottom:1px solid #ffffff35;margin-top:12px}
 .erritem{height:100%;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px}
 .errnum{font-size:clamp(8px,.72vw,11px);font-weight:850;white-space:nowrap;color:var(--white)}
@@ -70,14 +70,14 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 .errfill.critical{background:linear-gradient(180deg,#f08f8f,#a74352)}
 .errmonth{font-size:clamp(7px,.65vw,10px);color:var(--muted);white-space:nowrap;writing-mode:vertical-rl;transform:rotate(180deg);height:32px}
 @media(max-width:900px){.errbars{gap:3px;height:170px}.errtrack{height:110px}.errnum{font-size:8px}.errmonth{font-size:7px}}
-<style>
+
 .yearlegend{display:flex;gap:14px;font-size:11px;color:var(--muted);margin:2px 0 8px}.yearlegend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.yearlegend .ya:before{background:#9b83d4}.yearlegend .yf:before{background:#70d5df}
 .yearbars{display:flex;align-items:flex-end;gap:clamp(4px,1vw,12px);height:190px;padding:8px 3px 4px;border-bottom:1px solid #ffffff35;overflow-x:auto}
 .yearbaritem{height:100%;min-width:0;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px}
 .yearbarpair{height:140px;display:flex;align-items:flex-end;justify-content:center;gap:3px;width:100%}.yearbarpair i{display:block;width:min(12px,35%);min-height:1px;border-radius:3px 3px 0 0}.yearbarpair .ya{background:#9b83d4}.yearbarpair .yf{background:#70d5df}
 .yearbaritem b{font-size:clamp(7px,.65vw,10px);white-space:nowrap;color:var(--white)}.yearbaritem small{font-size:clamp(8px,.7vw,11px);color:var(--muted);white-space:nowrap}
 @media(max-width:900px){.yearbars{gap:5px}.yearbarpair i{width:8px}.yearbaritem b{font-size:8px}}
-<style>.histline{display:flex;gap:3px;overflow-x:auto;height:180px;align-items:end;border-bottom:1px solid #ffffff30;padding:5px}.histcol{min-width:25px;flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:4px}.histcol b{font-size:7px;white-space:nowrap;color:var(--muted)}.histbars{height:130px;display:flex;align-items:end;gap:2px}.histbars i{width:6px;display:block;min-height:2px;background:#8b78c9;border-radius:2px 2px 0 0}.histbars i+ i{background:#70d5df}<style>
+.histline{display:flex;gap:3px;overflow-x:auto;height:180px;align-items:end;border-bottom:1px solid #ffffff30;padding:5px}.histcol{min-width:25px;flex:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:4px}.histcol b{font-size:7px;white-space:nowrap;color:var(--muted)}.histbars{height:130px;display:flex;align-items:end;gap:2px}.histbars i{width:6px;display:block;min-height:2px;background:#8b78c9;border-radius:2px 2px 0 0}.histbars i+ i{background:#70d5df}
 .accuracy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
 .accuracy-card{background:#0e2035e8;border:1px solid #ffffff1c;border-radius:16px;padding:15px 17px;min-width:0}
 .accuracy-card h3{font-size:17px;margin:0 0 10px}
@@ -93,7 +93,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 .sparkrow{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:4px}.sparkrow>span{font-size:8px;color:var(--muted)}.sparkrow svg{width:100%;height:30px;display:block}
 .periodticks{display:flex;justify-content:space-between;gap:1px}.periodticks span{font-size:6px;color:var(--muted);white-space:nowrap;writing-mode:vertical-rl;transform:rotate(180deg);height:25px}
 @media(max-width:900px){.hist-years{grid-template-columns:1fr}.accuracy-grid{grid-template-columns:1fr}}
-<style>
+
 /* Forecast history: make period labels explicit and trend lines easier to distinguish */
 .yearforecast .yearbaritem small{font-size:9px!important;letter-spacing:-.1px;white-space:nowrap}
 .histmetric .sparkrow{grid-template-columns:52px minmax(0,1fr)!important;min-height:54px!important}

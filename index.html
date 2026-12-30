@@ -172,6 +172,17 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 .freesketch-slide .vlabel{grid-row:3!important;align-self:center!important;font-size:clamp(9px,.85vw,12px)!important;white-space:nowrap!important}
 @media(max-width:900px){.freesketch-slide .chartgrid{grid-template-columns:1fr!important}.freesketch-slide .vchart{height:245px!important;min-height:245px!important;gap:8px!important}.freesketch-slide .vbar{width:min(42px,72%)!important}}
 @media(max-width:520px){.freesketch-slide .vchart{gap:4px!important;padding-left:4px!important;padding-right:4px!important}.freesketch-slide .vlabel{font-size:8px!important}}
+
+/* Pemulihan scroll vertikal pada setiap halaman presentasi */
+html,body{overflow:hidden!important}
+.app{height:100dvh!important;min-height:0!important}
+.main{position:relative!important;flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;margin-bottom:58px!important}
+.slide{height:100%!important;max-height:100%!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;touch-action:pan-y!important;scrollbar-width:thin;scrollbar-color:#71879d #12243a}
+.slide.active{display:block!important}
+.slide::-webkit-scrollbar{width:9px}
+.slide::-webkit-scrollbar-track{background:#12243a;border-radius:8px}
+.slide::-webkit-scrollbar-thumb{background:#71879d;border-radius:8px;border:2px solid #12243a}
+@media(max-width:900px){.main{margin-bottom:62px!important}}
 </style>
 <style data-jss="" data-meta="MuiDialog">
 @media print {
@@ -681,7 +692,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 <script>
 const slides=[...document.querySelectorAll('.slide')];let current=0;
 const counter=document.getElementById('counter'),progress=document.getElementById('progress');
-function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>s.classList.toggle('active',n===current));counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';document.querySelector('.main').scrollTop=0;}
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);if(n===current)s.scrollTop=0;});counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';document.querySelector('.main').scrollTop=0;}
 function next(){show(current+1)}function prev(){show(current-1)}
 function toggleMenu(){document.getElementById('menu').classList.toggle('open')}
 function toggleFull(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}}

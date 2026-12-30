@@ -173,23 +173,9 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 @media(max-width:900px){.main{margin-bottom:62px!important}.freesketch-slide .chartgrid{grid-template-columns:1fr!important}.freesketch-slide .vchart{height:245px!important;min-height:245px!important;gap:8px!important}.freesketch-slide .vbar{width:min(42px,72%)!important}}
 @media(max-width:520px){.freesketch-slide .vchart{gap:4px!important;padding-left:4px!important;padding-right:4px!important}.freesketch-slide .vlabel{font-size:8px!important}}
 
-/* Scroll fix: halaman 10–14 memakai main sebagai satu-satunya scroll container */
-.main{height:auto!important;flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:thin!important;scrollbar-color:#71879d #12243a!important}
-.main>.slide[data-title="Perbandingan Q4 2025 dan Q4 2026"],
-.main>.slide[data-title="Freesketch 2026"],
-.main>.slide[data-title="Akumulasi performa divisi"],
-.main>.slide[data-title="Kesimpulan tahunan"],
-.main>.slide[data-title="Penutup"]{
- position:relative!important;inset:auto!important;width:100%!important;height:auto!important;
- min-height:100%!important;max-height:none!important;overflow:visible!important;
-}
-.main>.slide[data-title="Perbandingan Q4 2025 dan Q4 2026"].active,
-.main>.slide[data-title="Freesketch 2026"].active,
-.main>.slide[data-title="Akumulasi performa divisi"].active,
-.main>.slide[data-title="Kesimpulan tahunan"].active,
-.main>.slide[data-title="Penutup"].active{display:block!important}
-
-@media(max-width:900px){.main>.slide[data-title="Perbandingan Q4 2025 dan Q4 2026"],.main>.slide[data-title="Freesketch 2026"],.main>.slide[data-title="Akumulasi performa divisi"],.main>.slide[data-title="Kesimpulan tahunan"],.main>.slide[data-title="Penutup"]{min-height:100%!important}}
+/* Semua halaman memakai mekanisme scroll slide yang sama, termasuk halaman 9. */
+.slide{display:none;position:absolute;inset:0;overflow-y:auto!important;overflow-x:hidden!important;padding:3.2vh 5vw 7vh;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#71879d #12243a}
+.slide.active{display:block}
 </style>
 <style data-jss="" data-meta="MuiDialog">
 @media print {
@@ -681,7 +667,7 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 <script>
 const slides=[...document.querySelectorAll('.slide')];let current=0;
 const counter=document.getElementById('counter'),progress=document.getElementById('progress');
-function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);s.scrollTop=0;});document.querySelector('.main').scrollTop=0;counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';}
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>{s.classList.toggle('active',n===current);if(n===current)s.scrollTop=0;});counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');progress.style.width=((current+1)/slides.length*100)+'%';}
 function next(){show(current+1)}function prev(){show(current-1)}
 function toggleMenu(){document.getElementById('menu').classList.toggle('open')}
 function toggleFull(){if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}}

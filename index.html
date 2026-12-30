@@ -463,12 +463,13 @@ h1{font-size:clamp(46px,6.3vw,94px);line-height:.98;letter-spacing:-.055em;margi
 </div>
 </div></section>
 </main>
-<footer class="bottomnav">
-<button class="btn" onclick="prev()">‹ Sebelumnya</button>
-<div class="counter" id="counter">01 / 14</div>
-<button class="btn primary" onclick="next()">Berikutnya ›</button>
-</footer>
+
 </div>
+<nav id="persistent-slide-navigation" aria-label="Navigasi slide" style="position:fixed!important;display:flex!important;visibility:visible!important;opacity:1!important;left:0!important;right:0!important;bottom:0!important;height:62px!important;z-index:2147483000!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:0 2.4vw!important;background:rgba(6,17,29,.98)!important;border-top:1px solid rgba(255,255,255,.28)!important;box-sizing:border-box!important;pointer-events:auto!important;">
+<button type="button" onclick="prev()" style="display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;min-height:40px!important;padding:9px 16px!important;border:1px solid #ffffff55!important;border-radius:11px!important;background:#12283f!important;color:#fff!important;font-size:14px!important;font-weight:800!important;cursor:pointer!important;pointer-events:auto!important;">‹ Sebelumnya</button>
+<div id="counter" style="display:block!important;color:#c0ccda!important;font-size:13px!important;font-weight:800!important;">01 / 14</div>
+<button type="button" onclick="next()" style="display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;min-height:40px!important;padding:9px 16px!important;border:0!important;border-radius:11px!important;background:linear-gradient(120deg,#b78c48,#e5c57f)!important;color:#101a27!important;font-size:14px!important;font-weight:800!important;cursor:pointer!important;pointer-events:auto!important;">Berikutnya ›</button>
+</nav>
 <div class="menu" id="menu">
 <div class="menuhead"><div><div class="eyebrow">NAVIGASI PRESENTASI</div><h2 style="margin:8px 0">Pilih halaman</h2></div><button class="btn" onclick="toggleMenu()">✕ Tutup</button></div>
 <div class="menugrid" id="menugrid"></div>

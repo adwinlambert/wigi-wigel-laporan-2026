@@ -263,6 +263,11 @@
 
 @media(max-width:700px){}
 @media print{}
+
+/* Perbaikan scroll: setiap slide aktif memiliki area gulir sendiri */
+.main{position:relative!important;min-height:0!important;overflow:hidden!important}
+.slide{height:100%!important;max-height:100%!important;overflow-y:auto!important;overflow-x:hidden!important;-webkit-overflow-scrolling:touch!important;overscroll-behavior-y:contain!important;touch-action:pan-y!important}
+.slide.active{display:block!important}
 </style>
 </head>
 <body data-new-gr-c-s-check-loaded="14.1356.0" data-gr-ext-installed="">
